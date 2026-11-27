@@ -1,0 +1,8 @@
+{
+  "mcp": {
+    "sc-developer": {
+      "type": "remote",
+      "url": "https://edge-platform.sitecorecloud.io/mcp/developer"
+    }
+  }
+}

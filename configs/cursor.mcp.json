@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "sc-developer": {
+      "url": "https://edge-platform.sitecorecloud.io/mcp/developer"
+    }
+  }
+}

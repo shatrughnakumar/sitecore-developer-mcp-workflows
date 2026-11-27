@@ -1,0 +1,23 @@
+{
+  "environment": "sandbox",
+  "site": "demo-site",
+  "status": "pending-review",
+  "operations": [
+    {
+      "kind": "create-content-type",
+      "name": "Hero Banner Content",
+      "fields": [
+        "Heading",
+        "Supporting text",
+        "Image",
+        "Link"
+      ]
+    },
+    {
+      "kind": "create-component",
+      "name": "Hero Banner",
+      "content_type": "Hero Banner Content"
+    }
+  ],
+  "publish": false
+}
